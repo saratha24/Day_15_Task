@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Eligibility</title>
+</head>
+<body>
+    <script>
+        const employee = [
+            {id: "01", salary: 50000},
+            {id: "02", salary: 65000},
+            {id: "03", salary: 74000}
+        ]
+
+        const highSalary = employee.filter(emp => emp.salary > 60000);
+
+        const highSalaryId = highSalary.map(emp => emp.id);
+        console.log("High Paid Employees Ids:", highSalaryId);
+    </script>
+</body>
+</html>

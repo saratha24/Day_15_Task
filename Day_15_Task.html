@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 15 Task</title>
+</head>
+<body>
+    <script>
+        const names =["Anu", "sara", "Pinky"];
+        console.log("Task 1:", names);
+        names.push("diana");
+        console.log("Task 2:", names);
+
+        const removedName = names.shift();
+        console.log("Task 3:", removedName);
+        console.log(names);
+
+        const words = ["hello", "world", "js"];
+        const upperCase = words.map(word => word.toUpperCase());
+        console.log("Task 4:", upperCase);
+
+        const Numbers = [10, 5, 20];
+        const newArray = Numbers.map(num => num+1);
+        console.log("Task 5:", newArray);
+
+        const LongWords = words.filter(word => word.length > 4);
+        console.log("Task 6:", LongWords)
+
+        const temperatures = [32, 10, 25, 40];
+        const Answer = temperatures.filter(temp => temp < 30);
+        console.log("Task 7:", Answer);
+
+        const reduce = Numbers.reduce((sum,num) => sum + num, 0);
+        console.log("Task 8:", reduce);
+
+        const letters = ["A", "B", "C"];
+        const concatination = letters.reduce((concate,letter) => concate+letter, "" );
+        console.log("Task 9:", concatination);
+
+        const chaining = temperatures.filter(temp => temp < 30)
+        .reduce((total, temp) => total + temp,0);
+        console.log("Task 10: ", chaining);
+    </script>
+</body>
+</html>

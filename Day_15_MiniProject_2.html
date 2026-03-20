@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Totals</title>
+</head>
+<body>
+    <script>
+        const transaction = [
+            {name:"Watch", unitsSold: 10},
+            {name:"Mobile", unitsSold: 5},
+            {name:"Tv", unitsSold: 3}
+        ] 
+
+        const totalUnits = transaction.reduce((total, item) => total + item.unitsSold, 0);
+        console.log("Total Units Sold:", totalUnits);
+    </script>
+</body>
+</html>
